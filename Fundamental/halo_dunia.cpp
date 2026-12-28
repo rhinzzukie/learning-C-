@@ -1,4 +1,4 @@
-#include <iostream>
+#include <iostream> // mendefinisikan library (pustaka) , Input output Stream
 
 int main (){
     std::cout << "hello world";
